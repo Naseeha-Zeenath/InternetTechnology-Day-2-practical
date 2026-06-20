@@ -1,0 +1,39 @@
+.viewItem {
+
+    border: 3px;
+    border-radius: 10px;
+    background-color: rgb(234, 234, 233);
+    margin: 5px;
+}
+
+.description{
+    background-color: rgb(102, 116, 129);
+   color: aliceblue;
+    padding: 30px;
+    border: 5px;
+    border-radius: 20px;
+    font-family:cursive;
+}
+.hedding{
+    color:beige;
+    font-family:monospace;
+}
+
+#image1{
+    width: 270;
+    margin: 3%;
+}
+
+.nav-selection{
+    margin: 10px;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+}
+body{
+    background-image: url('../image/background-image.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-position: center;
+}
